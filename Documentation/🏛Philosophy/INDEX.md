@@ -5,5 +5,8 @@ The principles this code keeps, each pointed at the code that keeps it.
 ← [Wiki home](../README.md)
 
 <!-- wiki:index -->
-_Nothing filed here yet._
+| Page | What |
+|---|---|
+| [CHARACTER.md](CHARACTER.md) | Character: DATATYPE.KiCad |
+| [PRINCIPLES.md](PRINCIPLES.md) | Principles: DATATYPE.KiCad |
 <!-- /wiki:index -->

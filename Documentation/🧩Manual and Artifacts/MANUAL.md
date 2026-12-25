@@ -58,5 +58,5 @@ CAUTION: The upstream layout removes the `APK_` fields. Keep the first file if y
 
 - The page cannot import a `.net` file. It reads `.json`, `.ifc` and symbol files.
 - The export writes default text for empty fields. The default footprint is `Connector:XLR_3Pin` and the default library is `Audio`. Fill each field before you export.
-- The net list is read only in the page.
+- You cannot edit the net list in the page.
 - The symbol check reads the KLC rules that the page carries. It is not the KiCad checker.
